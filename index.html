@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ระบบรายงานสภาพอากาศ 77 จังหวัด</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>🌤️ รายงานสภาพอากาศ</h2>
+
+  <div class="control-group">
+    <label for="provinceSelect">เลือกจังหวัด (77 จังหวัด):</label>
+    <select id="provinceSelect">
+      <option value="">-- กรุณาเลือกจังหวัด --</option>
+    </select>
+  </div>
+
+  <button class="btn-geo" onclick="getCurrentLocation()">📍 ใช้ตำแหน่งปัจจุบันของฉัน</button>
+
+  <div class="divider">หรือ</div>
+
+  <div class="control-group">
+    <label>กรอกพิกัดด้วยตนเอง:</label>
+    <div class="coords-input">
+      <input type="number" step="any" id="latInput" placeholder="Latitude (เช่น 13.7563)">
+      <input type="number" step="any" id="lonInput" placeholder="Longitude (เช่น 100.5018)">
+    </div>
+    <button onclick="searchByCoords()">🔍 ค้นหาจากพิกัด</button>
+  </div>
+
+  <div id="result">
+    <p class="loading">กรุณาเลือกจังหวัด ระบุตำแหน่ง หรือกรอกพิกัดเพื่อดูข้อมูล</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
